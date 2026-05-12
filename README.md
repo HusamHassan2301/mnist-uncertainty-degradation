@@ -4,7 +4,7 @@
 of model degradation than accuracy alone — demonstrated across three 
 mechanistically distinct data quality degradation regimes.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HusamHassan2301/mnist-uncertainty-degradation/blob/main/notebook.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HusamHassan2301/mnist-uncertainty-degradation/blob/master/notebook.ipynb)
 
 ---
 
